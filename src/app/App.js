@@ -2,7 +2,6 @@ import * as React from "react";
 import { Routes, Route, Link } from "react-router-dom";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faLinkedinIn, faGithub, faInstagram, faTwitter } from '@fortawesome/free-brands-svg-icons';
-import { faRss } from "@fortawesome/free-solid-svg-icons";
 import logo from '../images/logo.png';
 import wave from '../images/wave.png';
 import employmentIcons from '../images/employment_icons.png';
@@ -13,22 +12,21 @@ function App() {
   return (
     <div className="App">
       <div className="Header">
-        <img src={logo} alt="Logo" height={30} width={20} />
+        <img src={logo} alt="Logo" height={30} width={20} style={{'opacity': '0.7'}}/>
         <div className="Header-socials">
-          <FontAwesomeIcon className="Social-link" icon={faLinkedinIn} size="md" style={{'marginLeft': '0px'}}/>
-          <FontAwesomeIcon className="Social-link" icon={faGithub} size="md"/>
-          <FontAwesomeIcon className="Social-link" icon={faRss} size="md"/>
-          <FontAwesomeIcon className="Social-link" icon={faTwitter} size="md"/>
-          <FontAwesomeIcon className="Social-link" icon={faInstagram} size="md" style={{'marginRight': '0px'}}/>
+          <a href='https://linkedin.com/in/zigao'><FontAwesomeIcon className="Social-link" icon={faLinkedinIn} size="md" style={{'marginLeft': '0px'}}/></a>
+          <a href='https://github.com/l1ghtspeed'><FontAwesomeIcon className="Social-link" icon={faGithub} size="md"/></a>
+          <a href='https://twitter.com/zi_gaoo'><FontAwesomeIcon className="Social-link" icon={faTwitter} size="md"/></a>
+          <a href='https://instagram.com/zi_gaoo'><FontAwesomeIcon className="Social-link" icon={faInstagram} size="md" style={{'marginRight': '0px'}}/></a>
         </div>
       </div>
       <div className="Body">
         <div className="Col-left">
           <div className="Row">
             <h1 style={{'marginLeft': '-3px'}}>Hey there</h1>
-            <img src={wave} alt="Hello" width={90} height={90} style={{ 'paddingTop': '10px', 'paddingLeft': '10px', 'opacity': '0.7'}} />
+            <img src={wave} alt="Hello" className="wave" style={{ 'paddingTop': '10px', 'paddingLeft': '10px', 'opacity': '0.7'}} />
           </div>
-          <img src={mountains} className="Body-image" width={390} height={140} style={{ 'opacity': '0.7'}}/>
+          <img src={mountains} className="Body-image" alt="mountains"  style={{ 'opacity': '0.7'}}/>
         </div>
         <div className="Col-right">
           <h3 className="Subtitle">I’m Zi, an aspiring startup<br/>founder and software engineer</h3>

@@ -1,6 +1,10 @@
 
+
 .App {
   margin: auto;
+  -webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
+  -moz-box-sizing: border-box;    /* Firefox, other Gecko */
+  box-sizing: border-box;  
   max-width: 890px;
   color: #585764;
 }
@@ -89,6 +93,11 @@ p {
 }
 
 
+a {
+  text-decoration: none;
+  color: #585764;
+}
+
 
 
 .Navbar {
@@ -106,25 +115,72 @@ p {
   font-size: 28px;
 }
 
+.Body-image {
+  width: 390px;
+  height: 140px;
+}
 
-@media (max-width: 890px) {
+.wave {
+  width: 90px;
+  height: 90px;
+}
+
+
+@media (max-width: 1000px) {
   .App {
     margin: 0px;
-    padding-right: 50px;
-    padding-left: 50px;
     width: 100%;
+    padding-left: 50px;
+    padding-right: 50px;
   }
+  .wave {
+    width: 70px;
+    height: 70px;
+  }
+  .Body-image {
+    width: 330px;
+    height: 110px;
+  }
+
+  .Body {
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .Col-left {
+    width: 330px;
+  }
+  .Col-right {
+    padding-left: 30px;
+    width: 350px;
+  }
+  .Col-left h1 {
+    font-size: 52px;
+  }
+  .Col-right h3 {
+    font-size: 24px;
+    line-height: 48px;
+  }
+  .Col-right p {
+    font-size: 12px;
+  }
+  .Navbar .Subtitle {
+    font-size: 18px;
+  }
+
+}
+
+@media only screen and (max-width: 600px) {
   .Body {
     flex-direction: column;
     width: 100%;
   }
+  
   .Header {
     padding-top: 50px;
     margin: 0px;
   }
-  .Body-image {
-    display: none;
-  }
+  
   .Col-left {
     width: 100%;
     padding-left: 0px;
@@ -142,21 +198,25 @@ p {
   .Navbar {
     margin-bottom: 20px;
   }
+  .App {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
 
-}
-
-@media only screen and (max-width: 450px) {
+  .Body-image {
+    display: none;
+  }
   .Col-left h1 {
-    font-size: 62px;
+    font-size: 52px;
   }
   .Col-right h3 {
-    font-size: 26px;
+    font-size: 24px;
     line-height: 48px;
   }
   .Col-right p {
-    font-size: 16px;
+    font-size: 12px;
   }
   .Navbar .Subtitle {
-    font-size: 20px;
+    font-size: 18px;
   }
 }
