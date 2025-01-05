@@ -11,6 +11,9 @@
 # production
 /build
 
+#
+/src/images/*.jpg
+
 # misc
 .DS_Store
 .env.local

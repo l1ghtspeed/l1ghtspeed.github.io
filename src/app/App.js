@@ -4,9 +4,22 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faLinkedinIn, faGithub, faInstagram, faTwitter } from '@fortawesome/free-brands-svg-icons';
 import logo from '../images/logo.png';
 import wave from '../images/wave.png';
-import employmentIcons from '../images/employment_icons.png';
-import mountains from '../images/mountains.png';
+
 import "./App.css";
+
+
+// Images
+import shinaamachi_station from '../images/shinaamachi_station.jpg';
+import hakone_in_rain from '../images/hakone_in_rain.jpg';
+import bicycle_1 from '../images/bicycle_1.jpg';
+import pink_clouds from '../images/pink_clouds.jpg'
+import osaka_alley from '../images/osaka_alley.jpg'
+import tokyo_night_roads from '../images/tokyo_night_roads.jpg'
+import tokyo_tower from '../images/tokyo_tower.jpg'
+import shibuya_crossing from '../images/shibuya_crossing.jpg'
+
+// hori images
+import shack from '../images/kid_father.jpg'
 
 function App() {
   return (
@@ -23,66 +36,74 @@ function App() {
       <div className="Body">
         <div className="Col-left">
           <div className="Row">
-            <h1 style={{'marginLeft': '-3px'}}>Hey there</h1>
-            <img src={wave} alt="Hello" className="wave" style={{ 'paddingTop': '10px', 'paddingLeft': '10px', 'opacity': '0.7'}} />
+            <h1>Hello </h1>
+           <img src={wave} alt="Hello" className="wave" style={{ 'paddingTop': '10px', 'paddingLeft': '10px', 'opacity': '0.7'}} />
           </div>
-          <img src={mountains} className="Body-image" alt="mountains"  style={{ 'opacity': '0.7'}}/>
-        </div>
-        <div className="Col-right">
-          <h3 className="Subtitle">I’m Zi, an aspiring startup<br/>founder and software engineer</h3>
-          <p>Currently: Co-Founder  @  Belay [VG ‘22], KP Fellow</p>
-          <div className="Row" style={{'marginTop': '15px'}}>
-            <p>Previously: Engineering  @   </p>
-            <img src={employmentIcons} alt="flex logos" width={144} height={24} style={{ 'marginTop': '2px', 'marginLeft': '5px' }}/>
-          </div>
+          <p>
+            I'm Zi. I like to take photos and write code. Some of my work is below.
+            <br/>
+            Click here for my resume. Click here to contact.
+          </p>
         </div>
       </div>
       <div className="Navbar">
-        <Link className="Subtitle" to="blog">Blog</Link>
-        <Link className="Subtitle" to="startups">Startups</Link>
-        <Link className="Subtitle" to="projects">Projects</Link>
-        <Link className="Subtitle" to="about">About</Link>
+        <Link className="Subtitle" to="photography">Photography</Link>
+        <Link className="Subtitle" to="techblog">Tech Blog</Link>
       </div>
       <Routes>
-        <Route path="/" element={<Blog />} />
-        <Route path="blog" element={<Blog />} />
-        <Route path="startups" element={<Startups />} />
-        <Route path="projects" element={<Projects />} />
-        <Route path="about" element={<About />} />
+        <Route path="/" element={<Photography />} />
+        <Route path="photography" element={<Photography />} />
+        <Route path="techblog" element={<TechBlog />} />
         <Route path='*' exact={true} element={<NotFound />} />
       </Routes>
     </div>
   );
 }
 
-function Blog() {
+function Photography() {
+  return (
+    <div className="photogrid">
+      <div className="verticalwrapper">
+        <img src={hakone_in_rain} className="verticalPhoto"/>
+      </div>
+      <div className="horizontalwrapper">
+        <img src={shack} className="horizontalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={bicycle_1} className="verticalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={pink_clouds} className="verticalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={shinaamachi_station} className="verticalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={osaka_alley} className="verticalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={tokyo_tower} className="verticalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={tokyo_night_roads} className="verticalPhoto"/>
+      </div>
+      <div className="verticalwrapper">
+        <img src={shibuya_crossing} className="verticalPhoto"/>
+      </div>
+      <div className="horizontalwrapper">
+        <img src={shack} className="horizontalPhoto"/>
+      </div>
+      <div className="horizontalwrapper">
+        <img src={shack} className="horizontalPhoto"/>
+      </div>
+    </div>
+  );
+}
+
+function TechBlog() {
   return (
     <div className="Content-column" >
-      <h2>Content coming soon!</h2>
-    </div>
-  );
-}
-
-function Startups() {
-  return (
-    <div className="Content-column" >
-      <h2>Content coming soon!</h2>
-    </div>
-  );
-}
-
-function Projects() {
-  return (
-      <div className="Content-column" >
-      <h2 >Content coming soon!</h2>
-    </div>
-  );
-}
-
-function About() {
-  return (
-    <div className="Content-column">
-      <h2>Content coming soon!</h2>
+      <h2>startup content coming soon!</h2>m
     </div>
   );
 }
@@ -90,7 +111,7 @@ function About() {
 function NotFound() {
   return (
     <div className="Content-column">
-      <h2>Content coming soon!</h2>
+      <h2>not found</h2>
     </div>
   );
 }
