@@ -1,0 +1,90 @@
+[
+  {
+    "src": "/images/photography/iceland-seal-1200.jpg",
+    "srcSet": "/images/photography/iceland-seal-640.jpg 640w, /images/photography/iceland-seal-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "A seal resting on blue ice in Iceland",
+    "group": "light"
+  },
+  {
+    "src": "/images/photography/hakone-in-rain-1200.jpg",
+    "srcSet": "/images/photography/hakone-in-rain-640.jpg 640w, /images/photography/hakone-in-rain-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1789,
+    "alt": "People with umbrellas crossing an orange bridge above a river in rainy Hakone",
+    "group": "light"
+  },
+  {
+    "src": "/images/photography/kid-father-1200.jpg",
+    "srcSet": "/images/photography/kid-father-640.jpg 640w, /images/photography/kid-father-1200.jpg 1200w",
+    "width": 1200,
+    "height": 800,
+    "alt": "Two people beside a small red building on a grassy hill",
+    "group": "light"
+  },
+  {
+    "src": "/images/photography/bicycle-1-1200.jpg",
+    "srcSet": "/images/photography/bicycle-1-640.jpg 640w, /images/photography/bicycle-1-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1680,
+    "alt": "A bicycle leaning against a stone wall in a sunlit green lane",
+    "group": "light"
+  },
+  {
+    "src": "/images/photography/iceland-sign-1200.jpg",
+    "srcSet": "/images/photography/iceland-sign-640.jpg 640w, /images/photography/iceland-sign-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "A yield sign beside a quiet coastal road in Iceland",
+    "group": "light"
+  },
+  {
+    "src": "/images/photography/pink-clouds-1200.jpg",
+    "srcSet": "/images/photography/pink-clouds-640.jpg 640w, /images/photography/pink-clouds-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "Pink evening clouds against a blue sky",
+    "group": "light"
+  },
+  {
+    "src": "/images/photography/shinaamachi-1200.jpg",
+    "srcSet": "/images/photography/shinaamachi-640.jpg 640w, /images/photography/shinaamachi-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Illuminated signs on a Tokyo street corner at dusk",
+    "group": "city"
+  },
+  {
+    "src": "/images/photography/osaka-alley-with-man-1200.jpg",
+    "srcSet": "/images/photography/osaka-alley-with-man-640.jpg 640w, /images/photography/osaka-alley-with-man-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "A person walking through a lantern-lit Osaka alley at night",
+    "group": "city"
+  },
+  {
+    "src": "/images/photography/tokyo-tower-1200.jpg",
+    "srcSet": "/images/photography/tokyo-tower-640.jpg 640w, /images/photography/tokyo-tower-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "Tokyo Tower glowing pink and blue above the city at night",
+    "group": "city"
+  },
+  {
+    "src": "/images/photography/shibuya-crossing-1200.jpg",
+    "srcSet": "/images/photography/shibuya-crossing-640.jpg 640w, /images/photography/shibuya-crossing-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "Shibuya Crossing and illuminated buildings seen from above at night",
+    "group": "city"
+  },
+  {
+    "src": "/images/photography/tokyo-night-roads-final-1200.jpg",
+    "srcSet": "/images/photography/tokyo-night-roads-final-640.jpg 640w, /images/photography/tokyo-night-roads-final-1200.jpg 1200w",
+    "width": 1200,
+    "height": 1800,
+    "alt": "A winding road through Tokyo at night, seen from above",
+    "group": "city"
+  }
+]
