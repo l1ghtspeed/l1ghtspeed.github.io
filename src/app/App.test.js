@@ -38,7 +38,7 @@ test('Interests link to poker, Instagram, and the Photography page', () => {
   render(<MemoryRouter initialEntries={['/about']}><App /></MemoryRouter>);
   expect(screen.getByRole('link', { name: 'play online against my agent' })).toHaveAttribute('href', 'https://github.com/l1ghtspeed');
   expect(screen.getByRole('link', { name: 'DM me' })).toHaveAttribute('href', 'https://www.instagram.com/zi_gaoo/');
-  userEvent.click(screen.getByRole('link', { name: 'street photography' }));
+  userEvent.click(screen.getByRole('link', { name: 'photography' }));
   expect(screen.getByRole('region', { name: 'Photography gallery' })).toBeInTheDocument();
   expect(screen.getAllByRole('img')).toHaveLength(photographs.length);
   userEvent.click(screen.getByRole('link', { name: 'About' }));
@@ -47,7 +47,9 @@ test('Interests link to poker, Instagram, and the Photography page', () => {
 test('The single writing entry opens the essay with references and one conceptual diagram', () => {
   window.scrollTo = jest.fn();
   render(<MemoryRouter><App /></MemoryRouter>);
+  const readingTime = screen.getByText(/\d+ min read/).textContent;
   userEvent.click(screen.getByRole('link', { name: 'On Doing Productive Work with AI' }));
+  expect(screen.getByText(readingTime)).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: 'On Doing Productive Work with AI' })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Writing Code Is Cheap Now' })).toHaveAttribute('href', 'https://simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/');
   expect(screen.getAllByRole('figure')).toHaveLength(1);

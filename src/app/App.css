@@ -119,3 +119,7 @@
 .photo-gallery .photo-column img { margin: 0; }
 
 html { scrollbar-gutter: stable; }
+
+.reading-metadata { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; margin-top: .6rem; font: .8125rem/1.8 monospace; color: var(--soft); }
+.essay-header .reading-metadata { margin-top: 1rem; }
+.reading-metadata time { display: inline; margin-top: 0; }

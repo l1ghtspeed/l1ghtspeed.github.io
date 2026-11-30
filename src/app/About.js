@@ -17,7 +17,7 @@ export default function About() {
     <section className="resume-section" aria-labelledby="internships-title"><h2 className="section-label" id="internships-title">Internships</h2><ul className="internship-list">{['Robinhood', 'Google', 'Tesla', 'Microsoft', 'Intel'].map(company => <li key={company}>{company}</li>)}</ul></section>
     <section className="resume-section" aria-labelledby="interests-title"><h2 className="section-label" id="interests-title">Interests</h2><div className="interest-copy">
       <p>Outside of work I enjoy punting in poker. I host home games in SF from time to time, <a href="https://www.instagram.com/zi_gaoo/">DM me</a> on Instagram if you want to join the action. Alternatively, <span className="poker-links"><a href="https://github.com/l1ghtspeed">play online against my agent</a>.</span></p>
-      <p>I also shoot <Link to="/photography">street photography</Link>.</p>
+      <p>I also shoot <Link to="/photography">photography</Link>.</p>
     </div></section>
   </article>;
 }

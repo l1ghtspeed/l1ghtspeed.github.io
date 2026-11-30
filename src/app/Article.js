@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { marked } from 'marked';
 import essay from '../content/productive-work.json';
+import ReadingTime from './ReadingTime';
 
 export function EvidenceDiagram() {
   return <figure className="evidence-diagram" aria-labelledby="evidence-diagram-caption">
@@ -17,7 +18,7 @@ export default function Article() {
   const [before, after] = essay.body.split('<!-- time-to-evidence-diagram -->');
   return <article className="essay-page" aria-labelledby="essay-title">
     <Link className="back-to-writing" to="/">All writing</Link>
-    <header className="essay-header"><h1 id="essay-title">{essay.title}</h1><time dateTime={essay.dateTime}>{essay.date}</time></header>
+    <header className="essay-header"><h1 id="essay-title">{essay.title}</h1><ReadingTime body={essay.body} date={essay.date} dateTime={essay.dateTime} /></header>
     <div className="essay-content" dangerouslySetInnerHTML={{ __html: marked.parse(before) }} />
     <EvidenceDiagram />
     <div className="essay-content" dangerouslySetInnerHTML={{ __html: marked.parse(after) }} />
