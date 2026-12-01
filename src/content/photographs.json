@@ -66,6 +66,72 @@
     "exposure": "f/2.8 · 1/800s · ISO 100"
   },
   {
+    "src": "/images/photography/sea-0-1200.jpg",
+    "srcSet": "/images/photography/sea-0-640.jpg 640w, /images/photography/sea-0-1200.jpg 1200w",
+    "width": 714,
+    "height": 1200,
+    "alt": "People walking up a narrow sunlit lane lined with shops",
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.6 · 1/2500s · ISO 320"
+  },
+  {
+    "src": "/images/photography/sea-12-1200.jpg",
+    "srcSet": "/images/photography/sea-12-640.jpg 640w, /images/photography/sea-12-1200.jpg 1200w",
+    "width": 790,
+    "height": 1200,
+    "alt": "A person looking out from a covered balcony over a misty landscape",
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/4000s · ISO 1000"
+  },
+  {
+    "src": "/images/photography/sea-13-1200.jpg",
+    "srcSet": "/images/photography/sea-13-640.jpg 640w, /images/photography/sea-13-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "Red lanterns hanging beside a green hillside",
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.6 · 1/4000s · ISO 320"
+  },
+  {
+    "src": "/images/photography/sea-14-1200.jpg",
+    "srcSet": "/images/photography/sea-14-640.jpg 640w, /images/photography/sea-14-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "People passing red lanterns outside a shop",
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.6 · 1/4000s · ISO 320"
+  },
+  {
+    "src": "/images/photography/sea-15-1200.jpg",
+    "srcSet": "/images/photography/sea-15-640.jpg 640w, /images/photography/sea-15-1200.jpg 1200w",
+    "width": 802,
+    "height": 1200,
+    "alt": "Golden koi swimming through turquoise water",
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/640s · ISO 200"
+  },
+  {
+    "src": "/images/photography/sea-16-1200.jpg",
+    "srcSet": "/images/photography/sea-16-640.jpg 640w, /images/photography/sea-16-1200.jpg 1200w",
+    "width": 838,
+    "height": 1200,
+    "alt": "The underside of a suspension bridge above a green valley",
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/400s · ISO 200"
+  },
+  {
     "src": "/images/photography/shinaamachi-1200.jpg",
     "srcSet": "/images/photography/shinaamachi-640.jpg 640w, /images/photography/shinaamachi-1200.jpg 1200w",
     "width": 1200,
@@ -116,5 +182,131 @@
     "camera": "Sony α7C II",
     "focalLength": "85mm",
     "exposure": "f/1.4 · 1/100s · ISO 800"
+  },
+  {
+    "src": "/images/photography/sea-1-1200.jpg",
+    "srcSet": "/images/photography/sea-1-640.jpg 640w, /images/photography/sea-1-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "Tuk-tuks and traffic viewed from above on a dark road",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/125s · ISO 1000"
+  },
+  {
+    "src": "/images/photography/sea-2-1200.jpg",
+    "srcSet": "/images/photography/sea-2-640.jpg 640w, /images/photography/sea-2-1200.jpg 1200w",
+    "width": 770,
+    "height": 1200,
+    "alt": "A person walking beneath colorful hanging lanterns at night",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/125s · ISO 1000"
+  },
+  {
+    "src": "/images/photography/sea-3-1200.jpg",
+    "srcSet": "/images/photography/sea-3-640.jpg 640w, /images/photography/sea-3-1200.jpg 1200w",
+    "width": 765,
+    "height": 1200,
+    "alt": "People walking beneath bright neon signs on a crowded night street",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/5 · 1/60s · ISO 4000"
+  },
+  {
+    "src": "/images/photography/sea-5-1200.jpg",
+    "srcSet": "/images/photography/sea-5-640.jpg 640w, /images/photography/sea-5-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "A crowd passing colorful neon signs at night",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/5 · 1/60s · ISO 4000"
+  },
+  {
+    "src": "/images/photography/sea-6-1200.jpg",
+    "srcSet": "/images/photography/sea-6-640.jpg 640w, /images/photography/sea-6-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "People gathered on a neon-lit street beneath a covered walkway",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/5 · 1/40s · ISO 4000"
+  },
+  {
+    "src": "/images/photography/sea-7-1200.jpg",
+    "srcSet": "/images/photography/sea-7-640.jpg 640w, /images/photography/sea-7-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "A tall pink neon sign glowing against the night sky",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/2.2 · 1/400s · ISO 4000"
+  },
+  {
+    "src": "/images/photography/sea-8-1200.jpg",
+    "srcSet": "/images/photography/sea-8-640.jpg 640w, /images/photography/sea-8-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "A crowded street framed by darkness and neon signs",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/2500s · ISO 4000"
+  },
+  {
+    "src": "/images/photography/sea-9-1200.jpg",
+    "srcSet": "/images/photography/sea-9-640.jpg 640w, /images/photography/sea-9-1200.jpg 1200w",
+    "width": 792,
+    "height": 1200,
+    "alt": "A tall building disappearing into a gray night sky",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/13s · ISO 320"
+  },
+  {
+    "src": "/images/photography/sea-11-1200.jpg",
+    "srcSet": "/images/photography/sea-11-640.jpg 640w, /images/photography/sea-11-1200.jpg 1200w",
+    "width": 837,
+    "height": 1200,
+    "alt": "A large paper lantern hanging outside a storefront",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/800s · ISO 400"
+  },
+  {
+    "src": "/images/photography/sea-17-1200.jpg",
+    "srcSet": "/images/photography/sea-17-640.jpg 640w, /images/photography/sea-17-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "People releasing a glowing paper lantern into the night",
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/250s · ISO 3200"
+  },
+  {
+    "src": "/images/photography/sea-18-1200.jpg",
+    "srcSet": "/images/photography/sea-18-640.jpg 640w, /images/photography/sea-18-1200.jpg 1200w",
+    "width": 800,
+    "height": 1200,
+    "alt": "A person holding a clear umbrella beneath glowing lanterns at night",
+    "group": "city"
+  },
+  {
+    "src": "/images/photography/sea-20-1200.jpg",
+    "srcSet": "/images/photography/sea-20-640.jpg 640w, /images/photography/sea-20-1200.jpg 1200w",
+    "width": 803,
+    "height": 1200,
+    "alt": "A man seated in a dimly lit room filled with clocks",
+    "group": "city"
   }
 ]
