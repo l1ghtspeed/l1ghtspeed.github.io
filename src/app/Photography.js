@@ -31,8 +31,8 @@ export default function Photography() {
   photographs.forEach((photo, index) => {
     const column = heights.indexOf(Math.min(...heights));
     columns[column].push({ ...photo, index });
-    const imageWidth = (galleryWidth - (count - 1) * 16) / count - 24;
-    heights[column] += imageWidth * photo.height / photo.width + 12 + (photo.camera ? 84 : 22) + 16;
+    const imageWidth = (galleryWidth - (count - 1) * 16) / count;
+    heights[column] += imageWidth * photo.height / photo.width + (photo.camera ? 64 : 22) + (photo.metadataEstimated && imageWidth < 250 ? 20 : 0) + 16;
   });
   return <section ref={galleryRef} className="photo-gallery" aria-label="Photography gallery" style={{ '--gallery-columns': count }}>
     {columns.map((column, index) => <div className="photo-column" key={index}>
@@ -41,7 +41,7 @@ export default function Photography() {
         sizes="(max-width: 28rem) calc(100vw - 3rem), (max-width: 40rem) calc((100vw - 4rem) / 2), (max-width: 48.5rem) calc((100vw - 7rem) / 2), (max-width: 55rem) 20.75rem, (max-width: 58.5rem) calc((100vw - 8rem) / 3), 16.833rem"
         alt={photo.alt} width={photo.width} height={photo.height}
         loading={photo.index < 3 ? 'eager' : 'lazy'} decoding="async" />
-        {photo.camera ? <figcaption><span className="photo-camera">{photo.camera} · {photo.focalLength}</span><span className="photo-exposure">{photo.exposure}</span></figcaption> : <div className="photo-caption-empty" aria-hidden="true" />}
+        {photo.camera ? <figcaption><span className="photo-camera">{photo.camera} · {photo.focalLength}{photo.metadataEstimated && <span aria-label="estimated camera settings"> · est.</span>}</span><span className="photo-exposure">{photo.exposure}</span></figcaption> : <div className="photo-caption-empty" aria-hidden="true" />}
       </figure>)}
     </div>)}
   </section>;

@@ -126,7 +126,11 @@
     "width": 1200,
     "height": 1800,
     "alt": "A person walking through a lantern-lit Osaka alley at night",
-    "group": "city"
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/125s · ISO 1600",
+    "metadataEstimated": true
   },
   {
     "src": "/images/photography/tokyo-tower-1200.jpg",
@@ -222,7 +226,11 @@
     "width": 800,
     "height": 1200,
     "alt": "A person holding a clear umbrella beneath glowing lanterns at night",
-    "group": "city"
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/60s · ISO 320",
+    "metadataEstimated": true
   },
   {
     "src": "/images/photography/sea-20-1200.jpg",
@@ -230,6 +238,10 @@
     "width": 803,
     "height": 1200,
     "alt": "A man seated in a dimly lit room filled with clocks",
-    "group": "city"
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/125s · ISO 1600",
+    "metadataEstimated": true
   }
 ]

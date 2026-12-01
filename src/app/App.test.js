@@ -45,7 +45,8 @@ test('Interests link to poker, Instagram, and the Photography page', () => {
   expect(screen.getByText('f/2.8 · 1/3200s · ISO 50')).toBeInTheDocument();
   expect(screen.getByText('iPhone 15 Pro · 6.765mm')).toBeInTheDocument();
   const missingMetadata = screen.getByAltText('A person walking through a lantern-lit Osaka alley at night').closest('figure');
-  expect(missingMetadata.querySelector('figcaption')).toBeNull();
+  expect(within(missingMetadata).getByLabelText('estimated camera settings')).toBeInTheDocument();
+  expect(missingMetadata).toHaveTextContent('f/1.4 · 1/125s · ISO 1600');
   userEvent.click(screen.getByRole('link', { name: 'About' }));
 });
 

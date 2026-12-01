@@ -128,8 +128,8 @@ html { scrollbar-gutter: stable; }
   .photo-gallery { width: min(52.5rem, calc(100vw - 6rem)); position: relative; left: 50%; transform: translateX(-50%); }
 }
 
-.photo-print { margin: 0; min-width: 0; padding: 12px 12px 0; background: #fffdf7; box-shadow: 0 2px 7px #302e2910; }
-.photo-print figcaption { padding: 16px 3px 22px; }
-.photo-camera { display: block; color: var(--ink); font: 13px/1.6 monospace; }
-.photo-exposure { display: block; margin-top: 4px; color: var(--soft); font: 12px/1.7 monospace; }
+.photo-print { margin: 0; min-width: 0; padding: 0; background: transparent; box-shadow: none; }
+.photo-print figcaption { padding: 10px 12px 12px; background: #fffdf7; }
+.photo-camera { display: block; color: var(--ink); font: 12px/1.6 monospace; }
+.photo-exposure { display: block; margin-top: 3px; color: var(--soft); font: 11px/1.7 monospace; }
 .photo-caption-empty { height: 22px; }
