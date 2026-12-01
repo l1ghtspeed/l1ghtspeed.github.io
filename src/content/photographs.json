@@ -110,17 +110,6 @@
     "exposure": "f/1.4 · 1/640s · ISO 200"
   },
   {
-    "src": "/images/photography/sea-16-1200.jpg",
-    "srcSet": "/images/photography/sea-16-640.jpg 640w, /images/photography/sea-16-1200.jpg 1200w",
-    "width": 838,
-    "height": 1200,
-    "alt": "The underside of a suspension bridge above a green valley",
-    "group": "light",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/1.4 · 1/400s · ISO 200"
-  },
-  {
     "src": "/images/photography/shinaamachi-1200.jpg",
     "srcSet": "/images/photography/shinaamachi-640.jpg 640w, /images/photography/shinaamachi-1200.jpg 1200w",
     "width": 1200,
