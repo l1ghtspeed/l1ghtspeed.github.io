@@ -30,7 +30,7 @@ export default function Photography() {
     {columns.map((column, index) => <div className="photo-column" key={index}>
       {column.map(photo => <img key={photo.src} src={`${process.env.PUBLIC_URL}${photo.src}`}
         srcSet={photo.srcSet.split(', ').map(source => `${process.env.PUBLIC_URL}${source}`).join(', ')}
-        sizes="(max-width: 28rem) calc(100vw - 3rem), (max-width: 40rem) calc((100vw - 4rem) / 2), (max-width: 48.5rem) calc((100vw - 7rem) / 2), (max-width: 55rem) 20.75rem, 13.5rem"
+        sizes="(max-width: 28rem) calc(100vw - 3rem), (max-width: 40rem) calc((100vw - 4rem) / 2), (max-width: 48.5rem) calc((100vw - 7rem) / 2), (max-width: 55rem) 20.75rem, (max-width: 58.5rem) calc((100vw - 8rem) / 3), 16.833rem"
         alt={photo.alt} width={photo.width} height={photo.height}
         loading={photo.index < 3 ? 'eager' : 'lazy'} decoding="async" />)}
     </div>)}

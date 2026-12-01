@@ -123,3 +123,7 @@ html { scrollbar-gutter: stable; }
 .reading-metadata { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; margin-top: .6rem; font: .8125rem/1.8 monospace; color: var(--soft); }
 .essay-header .reading-metadata { margin-top: 1rem; }
 .reading-metadata time { display: inline; margin-top: 0; }
+
+@media (min-width: 55.001rem) {
+  .photo-gallery { width: min(52.5rem, calc(100vw - 6rem)); position: relative; left: 50%; transform: translateX(-50%); }
+}
