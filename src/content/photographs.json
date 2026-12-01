@@ -5,7 +5,10 @@
     "width": 1200,
     "height": 1800,
     "alt": "A seal resting on blue ice in Iceland",
-    "group": "light"
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "200mm",
+    "exposure": "f/2.8 · 1/3200s · ISO 50"
   },
   {
     "src": "/images/photography/hakone-in-rain-1200.jpg",
@@ -13,7 +16,10 @@
     "width": 1200,
     "height": 1789,
     "alt": "People with umbrellas crossing an orange bridge above a river in rainy Hakone",
-    "group": "light"
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/2000s · ISO 160"
   },
   {
     "src": "/images/photography/kid-father-1200.jpg",
@@ -21,7 +27,10 @@
     "width": 1200,
     "height": 800,
     "alt": "Two people beside a small red building on a grassy hill",
-    "group": "light"
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/2.8 · 1/4000s · ISO 100"
   },
   {
     "src": "/images/photography/bicycle-1-1200.jpg",
@@ -29,7 +38,10 @@
     "width": 1200,
     "height": 1680,
     "alt": "A bicycle leaning against a stone wall in a sunlit green lane",
-    "group": "light"
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/2500s · ISO 100"
   },
   {
     "src": "/images/photography/iceland-sign-1200.jpg",
@@ -37,7 +49,10 @@
     "width": 1200,
     "height": 1800,
     "alt": "A yield sign beside a quiet coastal road in Iceland",
-    "group": "light"
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "40mm",
+    "exposure": "f/2.8 · 1/250s · ISO 50"
   },
   {
     "src": "/images/photography/pink-clouds-1200.jpg",
@@ -45,7 +60,10 @@
     "width": 1200,
     "height": 1800,
     "alt": "Pink evening clouds against a blue sky",
-    "group": "light"
+    "group": "light",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/2.8 · 1/800s · ISO 100"
   },
   {
     "src": "/images/photography/shinaamachi-1200.jpg",
@@ -53,7 +71,10 @@
     "width": 1200,
     "height": 1600,
     "alt": "Illuminated signs on a Tokyo street corner at dusk",
-    "group": "city"
+    "group": "city",
+    "camera": "iPhone 15 Pro",
+    "focalLength": "6.765mm",
+    "exposure": "f/1.8 · 1/50s · ISO 800"
   },
   {
     "src": "/images/photography/osaka-alley-with-man-1200.jpg",
@@ -69,7 +90,10 @@
     "width": 1200,
     "height": 1800,
     "alt": "Tokyo Tower glowing pink and blue above the city at night",
-    "group": "city"
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/160s · ISO 800"
   },
   {
     "src": "/images/photography/shibuya-crossing-1200.jpg",
@@ -77,7 +101,10 @@
     "width": 1200,
     "height": 1800,
     "alt": "Shibuya Crossing and illuminated buildings seen from above at night",
-    "group": "city"
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/80s · ISO 80"
   },
   {
     "src": "/images/photography/tokyo-night-roads-final-1200.jpg",
@@ -85,6 +112,9 @@
     "width": 1200,
     "height": 1800,
     "alt": "A winding road through Tokyo at night, seen from above",
-    "group": "city"
+    "group": "city",
+    "camera": "Sony α7C II",
+    "focalLength": "85mm",
+    "exposure": "f/1.4 · 1/100s · ISO 800"
   }
 ]

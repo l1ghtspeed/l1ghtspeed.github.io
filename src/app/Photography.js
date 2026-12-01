@@ -10,12 +10,19 @@ function columnCount() {
 }
 
 export default function Photography() {
+  const galleryRef = React.useRef(null);
+  const [galleryWidth, setGalleryWidth] = React.useState(840);
   const [count, setCount] = React.useState(3);
   React.useEffect(() => {
     document.title = 'Photography · Zi Gao';
     const resize = () => setCount(columnCount());
     resize(); window.addEventListener('resize', resize);
     return () => window.removeEventListener('resize', resize);
+  }, []);
+  React.useEffect(() => {
+    const observer = new ResizeObserver(([entry]) => setGalleryWidth(entry.contentRect.width));
+    observer.observe(galleryRef.current);
+    return () => observer.disconnect();
   }, []);
   // Keep the light-to-dark sequence, placing each image into the shortest column.
   // Separate tonal sections would leave empty space beneath shorter columns.
@@ -24,15 +31,18 @@ export default function Photography() {
   photographs.forEach((photo, index) => {
     const column = heights.indexOf(Math.min(...heights));
     columns[column].push({ ...photo, index });
-    heights[column] += photo.height / photo.width + 0.05;
+    const imageWidth = (galleryWidth - (count - 1) * 16) / count - 24;
+    heights[column] += imageWidth * photo.height / photo.width + 12 + (photo.camera ? 84 : 22) + 16;
   });
-  return <section className="photo-gallery" aria-label="Photography gallery" style={{ '--gallery-columns': count }}>
+  return <section ref={galleryRef} className="photo-gallery" aria-label="Photography gallery" style={{ '--gallery-columns': count }}>
     {columns.map((column, index) => <div className="photo-column" key={index}>
-      {column.map(photo => <img key={photo.src} src={`${process.env.PUBLIC_URL}${photo.src}`}
+      {column.map(photo => <figure className="photo-print" key={photo.src}><img src={`${process.env.PUBLIC_URL}${photo.src}`}
         srcSet={photo.srcSet.split(', ').map(source => `${process.env.PUBLIC_URL}${source}`).join(', ')}
         sizes="(max-width: 28rem) calc(100vw - 3rem), (max-width: 40rem) calc((100vw - 4rem) / 2), (max-width: 48.5rem) calc((100vw - 7rem) / 2), (max-width: 55rem) 20.75rem, (max-width: 58.5rem) calc((100vw - 8rem) / 3), 16.833rem"
         alt={photo.alt} width={photo.width} height={photo.height}
-        loading={photo.index < 3 ? 'eager' : 'lazy'} decoding="async" />)}
+        loading={photo.index < 3 ? 'eager' : 'lazy'} decoding="async" />
+        {photo.camera ? <figcaption><span className="photo-camera">{photo.camera} · {photo.focalLength}</span><span className="photo-exposure">{photo.exposure}</span></figcaption> : <div className="photo-caption-empty" aria-hidden="true" />}
+      </figure>)}
     </div>)}
   </section>;
 }

@@ -5,6 +5,7 @@ import App from './App';
 import { photographs } from './Photography';
 
 beforeEach(() => {
+  window.ResizeObserver = class { observe() {} disconnect() {} };
   window.matchMedia = jest.fn().mockImplementation(() => ({ matches: false }));
 });
 
@@ -41,6 +42,10 @@ test('Interests link to poker, Instagram, and the Photography page', () => {
   userEvent.click(screen.getByRole('link', { name: 'photography' }));
   expect(screen.getByRole('region', { name: 'Photography gallery' })).toBeInTheDocument();
   expect(screen.getAllByRole('img')).toHaveLength(photographs.length);
+  expect(screen.getByText('f/2.8 · 1/3200s · ISO 50')).toBeInTheDocument();
+  expect(screen.getByText('iPhone 15 Pro · 6.765mm')).toBeInTheDocument();
+  const missingMetadata = screen.getByAltText('A person walking through a lantern-lit Osaka alley at night').closest('figure');
+  expect(missingMetadata.querySelector('figcaption')).toBeNull();
   userEvent.click(screen.getByRole('link', { name: 'About' }));
 });
 
