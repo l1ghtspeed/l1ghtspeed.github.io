@@ -99,17 +99,6 @@
     "exposure": "f/1.6 · 1/4000s · ISO 320"
   },
   {
-    "src": "/images/photography/sea-14-1200.jpg",
-    "srcSet": "/images/photography/sea-14-640.jpg 640w, /images/photography/sea-14-1200.jpg 1200w",
-    "width": 800,
-    "height": 1200,
-    "alt": "People passing red lanterns outside a shop",
-    "group": "light",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/1.6 · 1/4000s · ISO 320"
-  },
-  {
     "src": "/images/photography/sea-15-1200.jpg",
     "srcSet": "/images/photography/sea-15-640.jpg 640w, /images/photography/sea-15-1200.jpg 1200w",
     "width": 802,
@@ -195,17 +184,6 @@
     "exposure": "f/1.4 · 1/125s · ISO 1000"
   },
   {
-    "src": "/images/photography/sea-2-1200.jpg",
-    "srcSet": "/images/photography/sea-2-640.jpg 640w, /images/photography/sea-2-1200.jpg 1200w",
-    "width": 770,
-    "height": 1200,
-    "alt": "A person walking beneath colorful hanging lanterns at night",
-    "group": "city",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/1.4 · 1/125s · ISO 1000"
-  },
-  {
     "src": "/images/photography/sea-3-1200.jpg",
     "srcSet": "/images/photography/sea-3-640.jpg 640w, /images/photography/sea-3-1200.jpg 1200w",
     "width": 765,
@@ -217,39 +195,6 @@
     "exposure": "f/5 · 1/60s · ISO 4000"
   },
   {
-    "src": "/images/photography/sea-5-1200.jpg",
-    "srcSet": "/images/photography/sea-5-640.jpg 640w, /images/photography/sea-5-1200.jpg 1200w",
-    "width": 800,
-    "height": 1200,
-    "alt": "A crowd passing colorful neon signs at night",
-    "group": "city",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/5 · 1/60s · ISO 4000"
-  },
-  {
-    "src": "/images/photography/sea-6-1200.jpg",
-    "srcSet": "/images/photography/sea-6-640.jpg 640w, /images/photography/sea-6-1200.jpg 1200w",
-    "width": 800,
-    "height": 1200,
-    "alt": "People gathered on a neon-lit street beneath a covered walkway",
-    "group": "city",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/5 · 1/40s · ISO 4000"
-  },
-  {
-    "src": "/images/photography/sea-7-1200.jpg",
-    "srcSet": "/images/photography/sea-7-640.jpg 640w, /images/photography/sea-7-1200.jpg 1200w",
-    "width": 800,
-    "height": 1200,
-    "alt": "A tall pink neon sign glowing against the night sky",
-    "group": "city",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/2.2 · 1/400s · ISO 4000"
-  },
-  {
     "src": "/images/photography/sea-8-1200.jpg",
     "srcSet": "/images/photography/sea-8-640.jpg 640w, /images/photography/sea-8-1200.jpg 1200w",
     "width": 800,
@@ -259,17 +204,6 @@
     "camera": "Sony α7C II",
     "focalLength": "85mm",
     "exposure": "f/1.4 · 1/2500s · ISO 4000"
-  },
-  {
-    "src": "/images/photography/sea-9-1200.jpg",
-    "srcSet": "/images/photography/sea-9-640.jpg 640w, /images/photography/sea-9-1200.jpg 1200w",
-    "width": 792,
-    "height": 1200,
-    "alt": "A tall building disappearing into a gray night sky",
-    "group": "city",
-    "camera": "Sony α7C II",
-    "focalLength": "85mm",
-    "exposure": "f/1.4 · 1/13s · ISO 320"
   },
   {
     "src": "/images/photography/sea-11-1200.jpg",
